@@ -1,0 +1,26 @@
+expense-tracker/
+│
+├── client/
+│
+├── server/
+│   │
+│   ├── config/
+│   │   └── db.js
+│   │
+│   ├── controllers/
+│   │
+│   ├── middleware/
+│   │
+│   ├── models/
+│   │
+│   ├── routes/
+│   │
+│   ├── utils/
+│   │
+│   ├── .env.example
+│   ├── package.json
+│   └── server.js
+│
+├── README.md
+├── .gitignore
+└── package.json (optional)
